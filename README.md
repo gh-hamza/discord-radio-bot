@@ -37,6 +37,15 @@ Point it at any internet radio stream and it joins your voice channel and plays 
 python radio_station_00er.py
 ```
 
+## 📻 Multiple stations at once
+
+`multi_radio_bots.py` runs **several radio bots in one process** – one bot account per station. Add an entry per station to the `BOTS` list (token, channel, stream URL) and start it:
+
+```bash
+pip install "discord.py[voice]" aiohttp
+python multi_radio_bots.py
+```
+
 ## 📄 License
 
 Released under the [MIT License](LICENSE).
