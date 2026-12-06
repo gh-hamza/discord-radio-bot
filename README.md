@@ -1,51 +1,53 @@
-<div align="center">
-
 # Discord Radio Bot
 
-**A tiny 24/7 radio bot that streams one audio stream into a Discord voice channel.**
+**Schlanker 24/7-Bot, der einen Audiostream dauerhaft in einen Discord-Sprachkanal überträgt.**
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![discord.py](https://img.shields.io/badge/discord.py-2.x-5865F2?logo=discord&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-required-007808?logo=ffmpeg&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-green)
+![Python](https://img.shields.io/badge/Python-3.10%2B-7A2332?style=flat-square)
+![discord.py](https://img.shields.io/badge/discord.py-2.x-26272B?style=flat-square)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-erforderlich-26272B?style=flat-square)
+![Lizenz](https://img.shields.io/badge/Lizenz-MIT-26272B?style=flat-square)
 
-</div>
+## Nutzen
 
-Point it at any internet radio stream and it joins your voice channel and plays it – perfect for a "radio station" channel on your server. Run one instance per station.
+Der Bot verbindet sich mit einem Sprachkanal und spielt einen beliebigen Internetradio-Stream ab, zum Beispiel für einen „Radiosender“-Kanal auf dem eigenen Server. Pro Sender läuft eine Instanz.
 
-## 📦 Requirements
+## Voraussetzungen
 
-- Python 3.10+
-- [FFmpeg](https://ffmpeg.org/) in your `PATH`
+- Python 3.10 oder neuer
+- [FFmpeg](https://ffmpeg.org/) im `PATH`
 - `pip install "discord.py[voice]"`
 
-## ⚙️ Setup
+## Einrichtung
 
-1. Create a bot in the [Discord Developer Portal](https://discord.com/developers/applications) and invite it to your server
-2. Open `radio_station_00er.py` and fill in:
+1. Bot im [Discord Developer Portal](https://discord.com/developers/applications) anlegen und auf den Server einladen
+2. In `radio_station_00er.py` folgende Werte eintragen:
 
-| Variable | Description |
-|---|---|
-| `TOKEN` | Your bot token (**never commit it!**) |
-| `CHANNEL_ID` | ID of the voice channel (as a number) |
-| `AUDIO_URL` | URL of the audio/radio stream |
-| `STATUS_TEXT` | Text shown as the bot's activity |
+| Variable | Beschreibung |
+|:--|:--|
+| `TOKEN` | Bot-Token (**niemals ins Repository übernehmen**) |
+| `CHANNEL_ID` | ID des Sprachkanals (als Zahl) |
+| `AUDIO_URL` | Adresse des Audio- bzw. Radiostreams |
+| `STATUS_TEXT` | Text, der als Aktivität des Bots angezeigt wird |
 
-3. Start it:
+3. Starten:
 
 ```bash
 python radio_station_00er.py
 ```
 
-## 📻 Multiple stations at once
+## Mehrere Sender gleichzeitig
 
-`multi_radio_bots.py` runs **several radio bots in one process** – one bot account per station. Add an entry per station to the `BOTS` list (token, channel, stream URL) and start it:
+`multi_radio_bots.py` betreibt **mehrere Radio-Bots in einem Prozess**, mit je einem Bot-Konto pro Sender. Pro Sender einen Eintrag (Token, Kanal, Stream-Adresse) in der Liste `BOTS` ergänzen und starten:
 
 ```bash
 pip install "discord.py[voice]" aiohttp
 python multi_radio_bots.py
 ```
 
-## 📄 License
+## Lizenz
 
-Released under the [MIT License](LICENSE).
+Veröffentlicht unter der [MIT-Lizenz](LICENSE).
+
+---
+
+<sub>Entwickelt von Hamza ([gh-hamza](https://github.com/gh-hamza))</sub>
