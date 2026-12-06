@@ -2,10 +2,10 @@
 
 **Schlanker 24/7-Bot, der einen Audiostream dauerhaft in einen Discord-Sprachkanal überträgt.**
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-7A2332?style=flat-square)
-![discord.py](https://img.shields.io/badge/discord.py-2.x-26272B?style=flat-square)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-erforderlich-26272B?style=flat-square)
-![Lizenz](https://img.shields.io/badge/Lizenz-MIT-26272B?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3.10%2B-2D333B?style=flat-square)
+![discord.py](https://img.shields.io/badge/discord.py-2.x-161B22?style=flat-square)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-erforderlich-161B22?style=flat-square)
+![Lizenz](https://img.shields.io/badge/Lizenz-MIT-161B22?style=flat-square)
 
 ## Nutzen
 
